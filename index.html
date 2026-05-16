@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GIFective</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body data-page="home">
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="GIFective home">
+      <img src="assets/images/gifective-logo.png" alt="" class="brand-mark">
+      <span>GIFective</span>
+    </a>
+    <nav class="progress-nav" aria-label="Experiment progress">
+      <span aria-current="page">ID</span>
+      <span>Consent</span>
+      <span>Details</span>
+      <span>Intro</span>
+      <span>Review</span>
+    </nav>
+  </header>
+
+  <main class="app-shell home-layout">
+    <section class="intro-copy">
+      <p class="eyebrow">Emotion recognition with GIFs</p>
+      <h1>GIFective</h1>
+      <p>
+        Rate GIF stimuli by valence and arousal, then keep a local record of the
+        participant response for review.
+      </p>
+
+      <form class="form-panel" id="participant-form" action="consent.html" novalidate>
+        <label for="participant-id">Participant ID</label>
+        <div class="inline-form">
+          <input id="participant-id" name="participantId" type="text" placeholder="Person001" autocomplete="off" required>
+          <button class="button primary" type="submit">Next</button>
+        </div>
+        <p class="form-message" data-form-message aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="media-stage" aria-label="Welcome GIF">
+      <img src="assets/gifs/welcome.gif" alt="Welcome animation" class="welcome-gif">
+    </section>
+  </main>
+
+  <aside class="notice-banner" data-notice-banner>
+    <p>This demo stores consent, details, and ratings in this browser only.</p>
+    <button class="button ghost" type="button" data-accept-notice>OK</button>
+  </aside>
+</body>
+</html>

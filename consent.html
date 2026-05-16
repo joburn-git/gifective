@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Consent | GIFective</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body data-page="consent">
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="GIFective home">
+      <img src="assets/images/gifective-logo.png" alt="" class="brand-mark">
+      <span>GIFective</span>
+    </a>
+    <nav class="progress-nav" aria-label="Experiment progress">
+      <a href="index.html">ID</a>
+      <span aria-current="page">Consent</span>
+      <span>Details</span>
+      <span>Intro</span>
+      <span>Review</span>
+    </nav>
+  </header>
+
+  <main class="app-shell narrow">
+    <section class="form-panel">
+      <p class="eyebrow">Before you begin</p>
+      <h1>Consent</h1>
+      <p>
+        You will be asked for a participant ID, age, and gender selection before
+        rating the GIF stimulus. Ratings are stored locally in this browser.
+      </p>
+
+      <form id="consent-form" action="participant-details.html" novalidate>
+        <label class="checkbox-row" for="consent-accepted">
+          <input id="consent-accepted" name="consentAccepted" type="checkbox" required>
+          <span>I agree to continue with the GIFective activity.</span>
+        </label>
+        <p class="form-message" data-form-message aria-live="polite"></p>
+
+        <div class="button-row">
+          <a class="button secondary" href="index.html">Back</a>
+          <button class="button primary" type="submit">Next</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

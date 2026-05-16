@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Review GIF | GIFective</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body data-page="experiment">
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="GIFective home">
+      <img src="assets/images/gifective-logo.png" alt="" class="brand-mark">
+      <span>GIFective</span>
+    </a>
+    <nav class="progress-nav" aria-label="Experiment progress">
+      <a href="index.html">ID</a>
+      <a href="consent.html">Consent</a>
+      <a href="participant-details.html">Details</a>
+      <a href="introduction.html">Intro</a>
+      <span aria-current="page">Review</span>
+    </nav>
+  </header>
+
+  <main class="experiment-layout">
+    <section class="stimulus-area" aria-live="polite">
+      <p class="eyebrow" data-trial-label>Trial</p>
+      <h1 data-countdown-label>First GIF in</h1>
+      <div class="countdown" data-countdown>5</div>
+      <img data-stimulus-image alt="GIF stimulus" class="stimulus-image" hidden>
+    </section>
+
+    <form class="rating-panel" id="rating-form" action="thank-you.html" novalidate>
+      <div class="rating-control">
+        <div class="rating-header">
+          <label for="valence">Valence</label>
+          <output for="valence" data-output="valence">5</output>
+        </div>
+        <input id="valence" name="valence" type="range" min="0" max="10" step="1" value="5" data-rating-slider disabled>
+        <div class="range-labels" aria-hidden="true">
+          <span>0</span>
+          <span>5</span>
+          <span>10</span>
+        </div>
+      </div>
+
+      <div class="rating-control">
+        <div class="rating-header">
+          <label for="arousal">Arousal</label>
+          <output for="arousal" data-output="arousal">5</output>
+        </div>
+        <input id="arousal" name="arousal" type="range" min="0" max="10" step="1" value="5" data-rating-slider disabled>
+        <div class="range-labels" aria-hidden="true">
+          <span>0</span>
+          <span>5</span>
+          <span>10</span>
+        </div>
+      </div>
+
+      <p class="form-message" data-form-message aria-live="polite">Ratings unlock after the countdown.</p>
+
+      <div class="button-row">
+        <a class="button secondary" href="introduction.html">Back</a>
+        <button class="button primary" type="submit" data-next-trial disabled>Next</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>

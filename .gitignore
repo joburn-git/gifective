@@ -1,0 +1,22 @@
+.DS_Store
+Thumbs.db
+*.log
+
+# Local environment files
+.env
+.env.*
+
+# Dependency and build output folders
+node_modules/
+dist/
+build/
+coverage/
+
+# Large raw research assets should use Git LFS or release assets instead.
+*.mp4
+*.mov
+*.avi
+*.zip
+data/*.csv
+data/*.tsv
+data/*.xlsx

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thank You | GIFective</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body data-page="thank-you">
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="GIFective home">
+      <img src="assets/images/gifective-logo.png" alt="" class="brand-mark">
+      <span>GIFective</span>
+    </a>
+    <nav class="progress-nav" aria-label="Experiment progress">
+      <a href="index.html">ID</a>
+      <a href="consent.html">Consent</a>
+      <a href="participant-details.html">Details</a>
+      <a href="introduction.html">Intro</a>
+      <span aria-current="page">Done</span>
+    </nav>
+  </header>
+
+  <main class="app-shell narrow">
+    <section class="form-panel">
+      <p class="eyebrow">Complete</p>
+      <h1>Thank you.</h1>
+      <p>Your latest local response is shown below.</p>
+
+      <dl class="response-summary" data-response-summary>
+        <div>
+          <dt>Participant</dt>
+          <dd data-summary-participant>Not recorded</dd>
+        </div>
+        <div>
+          <dt>Valence</dt>
+          <dd data-summary-valence>Not recorded</dd>
+        </div>
+        <div>
+          <dt>Arousal</dt>
+          <dd data-summary-arousal>Not recorded</dd>
+        </div>
+      </dl>
+
+      <div class="button-row">
+        <button class="button secondary" type="button" data-download-responses>Download CSV</button>
+        <button class="button primary" type="button" data-reset-experiment>Restart</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
